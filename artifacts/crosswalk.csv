@@ -14,18 +14,18 @@ Florida,57,578,1.0
 BYU,252,576,1.0
 Ohio St.,194,575,1.0
 Arizona,12,574,0.9982608695652174
-UCLA,26,571,1.0
+UCLA,26,572,1.0
+West Virginia,277,571,1.0
+Virginia,258,570,1.0
 Villanova,222,570,1.0
-West Virginia,277,570,1.0
+Iowa,2294,569,1.0
 Connecticut,41,569,1.0
-Virginia,258,569,1.0
 Texas,251,569,1.0
-Iowa,2294,568,1.0
 Houston,248,568,1.0
+Texas Tech,2641,567,1.0
 Illinois,356,567,1.0
 Baylor,239,566,1.0
 UAB,5,566,1.0
-Texas Tech,2641,566,1.0
 Oregon,2483,565,1.0
 VCU,2670,564,1.0
 Maryland,120,563,1.0
@@ -40,18 +40,18 @@ Saint Mary's,2608,556,1.0
 Michigan,130,554,1.0
 Miami FL,2390,553,1.0
 Texas A&M,245,553,1.0
-Iowa St.,66,552,1.0
+Iowa St.,66,553,1.0
+Arkansas,8,552,0.9981916817359855
 Colorado,38,552,1.0
-Arkansas,8,551,0.9981884057971014
-Cincinnati,2132,551,1.0
 Florida St.,52,551,1.0
+Cincinnati,2132,551,1.0
+Vermont,261,551,0.9981884057971014
 Marquette,269,551,1.0
-Vermont,261,550,0.9981851179673321
-TCU,2628,550,1.0
 Pittsburgh,221,549,1.0
+TCU,2628,549,1.0
+Virginia Tech,259,548,1.0
+USC,30,547,1.0
 Stanford,24,547,1.0
-Virginia Tech,259,547,1.0
-USC,30,546,1.0
 Minnesota,135,546,1.0
 Oklahoma,201,545,1.0
 Oklahoma St.,197,544,1.0
@@ -63,20 +63,20 @@ Dayton,2168,540,1.0
 Bradley,71,540,1.0
 Missouri,142,540,1.0
 Mississippi St.,344,540,1.0
+Auburn,2,540,0.9981515711645101
 Butler,2086,540,1.0
-Norfolk St.,2450,539,0.9981481481481481
-Auburn,2,539,0.9981481481481481
+Old Dominion,295,539,1.0
 Wichita St.,2724,539,1.0
 Boise St.,68,539,1.0
-Old Dominion,295,539,1.0
+Norfolk St.,2450,539,0.9981481481481481
 Valparaiso,2674,538,1.0
-Clemson,228,538,1.0
 Texas Southern,2640,538,0.9981447124304267
 LSU,99,538,1.0
+Clemson,228,537,1.0
 Western Kentucky,98,536,1.0
 Belmont,2057,536,1.0
 Colorado St.,36,536,1.0
-Washington,264,535,1.0
+Washington,264,536,1.0
 Oakland,2473,535,0.9981343283582089
 Middle Tennessee,2393,535,1.0
 Boston College,103,535,1.0
@@ -89,15 +89,15 @@ California,25,533,1.0
 Penn St.,213,533,1.0
 Mississippi,145,532,1.0
 Washington St.,265,532,1.0
+Georgia,61,532,1.0
 St. John's,2599,532,0.99812382739212
-UTEP,2638,531,1.0
 Davidson,2166,531,1.0
 Oral Roberts,198,531,0.9981203007518797
 New Mexico St.,166,531,1.0
-Georgia,61,531,1.0
-Illinois St.,2287,530,1.0
+Robert Morris,2523,531,1.0
+UTEP,2638,531,1.0
+Illinois St.,2287,531,1.0
 Louisiana,309,530,0.9981167608286252
-Robert Morris,2523,530,1.0
 Providence,2507,530,1.0
 Akron,2006,530,1.0
 Seton Hall,2550,530,0.9981167608286252
@@ -130,53 +130,53 @@ Delaware,48,523,1.0
 Purdue Fort Wayne,2870,523,1.0
 Mercer,2382,523,0.9980916030534351
 Northern Iowa,2460,523,0.9980916030534351
+Monmouth,2405,523,1.0
 Evansville,339,523,1.0
 Wofford,2747,522,1.0
-Monmouth,2405,522,1.0
 Georgetown,46,522,1.0
 Santa Clara,2541,522,1.0
 Saint Louis,139,522,1.0
+Western Carolina,2717,521,1.0
 Mississippi Valley St.,2400,521,1.0
-VMI,2678,520,1.0
-SMU,2567,520,1.0
+Eastern Kentucky,2198,520,1.0
 Ohio,195,520,0.9980806142034548
-Western Carolina,2717,520,1.0
+SMU,2567,520,1.0
+Radford,2515,520,0.9980806142034548
+VMI,2678,520,1.0
 South Florida,58,519,1.0
-Eastern Kentucky,2198,519,1.0
-Oregon St.,204,519,1.0
-Radford,2515,519,0.9980769230769231
+UT Arlington,250,519,1.0
+Fairfield,2217,519,0.9980769230769231
 Chattanooga,236,519,1.0
+Oregon St.,204,519,1.0
 Miami OH,193,518,1.0
-Fairfield,2217,518,0.9980732177263969
-Hofstra,2275,518,0.9961538461538462
 Rutgers,164,518,1.0
-UT Arlington,250,518,1.0
+North Texas,249,518,1.0
+Hofstra,2275,518,0.9961538461538462
 Bowling Green,189,517,0.9980694980694981
-Southern Miss,2572,517,1.0
 Drake,2181,517,0.9980694980694981
 Arkansas Pine Bluff,2029,517,1.0
 Furman,231,517,1.0
-North Texas,249,517,1.0
+Southern Miss,2572,517,1.0
 Pepperdine,2492,517,1.0
-Central Michigan,2117,516,1.0
-Temple,218,516,1.0
 La Salle,2325,516,1.0
 Mount St. Mary's,116,516,1.0
-Massachusetts,113,515,1.0
-Florida Gulf Coast,526,515,1.0
-Lipscomb,288,515,1.0
-Prairie View A&M,2504,515,0.998062015503876
-Alcorn St.,2016,515,0.998062015503876
-Coppin St.,2154,515,0.998062015503876
+Florida Gulf Coast,526,516,1.0
+Coppin St.,2154,516,0.9980657640232108
+Eastern Washington,331,516,1.0
+Lipscomb,288,516,1.0
+Central Michigan,2117,516,1.0
+Temple,218,516,1.0
+Alcorn St.,2016,516,0.9980657640232108
 Wright St.,2750,515,0.998062015503876
 The Citadel,2643,515,0.998062015503876
-Eastern Washington,331,515,1.0
+Prairie View A&M,2504,515,0.998062015503876
+Portland,2501,515,1.0
+North Dakota St.,2449,515,1.0
 Colgate,2142,515,1.0
+Massachusetts,113,515,1.0
 Campbell,2097,515,1.0
-Georgia Southern,290,514,1.0
-North Dakota St.,2449,514,1.0
 Kent St.,2309,514,0.9980582524271845
-Portland,2501,514,1.0
+Georgia Southern,290,514,1.0
 Kennesaw St.,338,513,1.0
 James Madison,256,513,0.9980544747081712
 Stony Brook,2619,513,1.0
@@ -193,42 +193,42 @@ Rice,242,511,1.0
 Jackson St.,2296,511,0.998046875
 Troy,2653,511,1.0
 South Carolina,2579,510,1.0
+Utah,254,510,1.0
 Marist,2368,510,0.9980430528375733
 Southern Utah,253,509,1.0
-Long Beach St.,299,509,1.0
 UC Irvine,300,509,0.9960861056751468
-Utah,254,509,1.0
+Long Beach St.,299,509,1.0
 Towson,119,509,1.0
 Rider,2520,508,1.0
 George Washington,45,508,1.0
 North Carolina A&T,2448,508,1.0
 UC Santa Barbara,2540,507,1.0
 Florida Atlantic,2226,507,0.9980314960629921
+Grambling St.,2755,507,1.0
+Drexel,2182,507,1.0
 UTSA,2636,507,0.9980314960629921
 Cleveland St.,325,507,0.9980314960629921
 Jacksonville,294,506,1.0
 Longwood,2344,506,0.9980276134122288
-Lamar,2320,506,1.0
-Fresno St.,278,506,1.0
 Rhode Island,227,506,1.0
-Drexel,2182,506,1.0
-Grambling St.,2755,506,1.0
 Northwestern St.,2466,506,1.0
+Lamar,2320,506,1.0
+Coastal Carolina,324,506,1.0
+Northeastern,111,506,1.0
+Fresno St.,278,506,1.0
 Weber St.,2692,506,1.0
-North Florida,2454,505,1.0
 San Francisco,2539,505,1.0
-Sacred Heart,2529,505,1.0
 South Alabama,6,505,1.0
 Southern Illinois,79,505,1.0
 Southeast Missouri St.,2546,505,1.0
-Northeastern,111,505,1.0
-Coastal Carolina,324,505,1.0
+North Florida,2454,505,1.0
+Sacred Heart,2529,505,1.0
 Denver,2172,504,1.0
+Texas St.,326,504,1.0
 Milwaukee,270,504,1.0
-UNC Wilmington,350,504,1.0
 Eastern Michigan,2199,504,1.0
+UNC Wilmington,350,504,1.0
 Howard,47,503,1.0
-Texas St.,326,503,1.0
 Green Bay,2739,503,1.0
 UMBC,2378,503,1.0
 Nicholls St.,2447,503,0.998015873015873
@@ -238,9 +238,9 @@ Tennessee St.,2634,502,0.996031746031746
 Northern Arizona,2464,502,0.9980119284294234
 Wyoming,2751,502,1.0
 Arkansas St.,2032,502,1.0
-Northern Illinois,2459,501,1.0
-Appalachian St.,2026,501,1.0
+Appalachian St.,2026,502,1.0
 Gardner Webb,2241,501,1.0
+Northern Illinois,2459,501,1.0
 William & Mary,2729,500,1.0
 Cal St. Fullerton,2239,500,0.998003992015968
 High Point,2272,500,0.998003992015968
@@ -254,37 +254,37 @@ Chicago St.,2130,499,1.0
 Northern Colorado,2458,499,1.0
 Southern,2582,499,0.998
 USC Upstate,2908,498,1.0
+Detroit Mercy,2174,498,1.0
+Loyola Marymount,2351,498,1.0
+McNeese St.,2377,498,1.0
 Sam Houston St.,2534,498,0.9979959919839679
-Lehigh,2329,497,1.0
-Samford,2535,497,0.9959919839679359
-Ball St.,2050,497,1.0
-Binghamton,2066,497,1.0
-Morgan St.,2415,497,0.9979919678714859
-Loyola Marymount,2351,497,1.0
-Pacific,279,497,0.9979919678714859
-Detroit Mercy,2174,497,1.0
-Louisiana Monroe,2433,497,1.0
 Charlotte,2429,497,1.0
-McNeese St.,2377,497,1.0
+Ball St.,2050,497,1.0
+Samford,2535,497,0.9959919839679359
+Pacific,279,497,0.9979919678714859
+Lehigh,2329,497,1.0
+Morgan St.,2415,497,0.9979919678714859
+Binghamton,2066,497,1.0
+NJIT,2885,497,1.0
+Louisiana Monroe,2433,497,1.0
 Montana St.,147,496,1.0
-NJIT,2885,496,1.0
 Siena,2561,496,1.0
 UMKC,140,496,0.9959839357429718
 Georgia St.,2247,496,0.9979879275653923
 Tulane,2655,495,0.9979838709677419
-Alabama St.,2011,494,1.0
-Saint Peter's,2612,494,1.0
+Alabama St.,2011,495,1.0
+Navy,2426,494,1.0
 Central Arkansas,2110,494,1.0
+Saint Peter's,2612,494,1.0
+Niagara,315,494,0.997979797979798
 Stephen F. Austin,2617,493,1.0
-Niagara,315,493,0.9979757085020243
-Navy,2426,493,1.0
 Lafayette,322,493,1.0
 Little Rock,2031,493,1.0
 South Carolina St.,2569,493,1.0
 Albany,399,493,0.9979757085020243
 Army,349,493,0.9979757085020243
+American,44,493,1.0
 IU Indy,85,493,0.9959595959595959
-American,44,492,1.0
 Southeastern Louisiana,2545,492,1.0
 Fairleigh Dickinson,161,492,1.0
 Cal St. Bakersfield,2934,492,1.0
@@ -310,16 +310,16 @@ Utah Valley,3084,484,1.0
 UC Riverside,27,484,1.0
 Florida A&M,50,484,0.9958847736625515
 UT Rio Grande Valley,292,484,1.0
-Cal St. Northridge,2463,481,1.0
+Western Illinois,2710,482,1.0
 Loyola MD,2352,481,1.0
-Western Illinois,2710,481,1.0
-Maine,311,480,1.0
+Cal St. Northridge,2463,481,1.0
+Maryland Eastern Shore,2379,481,1.0
 Manhattan,2363,480,1.0
-Maryland Eastern Shore,2379,480,1.0
+Maine,311,480,1.0
 New Hampshire,160,478,1.0
 Portland St.,2502,477,1.0
-East Carolina,151,476,1.0
-North Carolina Central,2428,476,1.0
+East Carolina,151,477,1.0
+North Carolina Central,2428,477,1.0
 Bryant,2803,476,0.9979035639412998
 UC Davis,302,474,1.0
 Hawaii,62,471,1.0
@@ -327,14 +327,14 @@ Seattle,2547,470,0.9978768577494692
 Houston Christian,2277,469,1.0
 Idaho St.,304,469,1.0
 LIU,112358,465,0.9451219512195121
-Alabama A&M,2010,462,0.9978401727861771
+Alabama A&M,2010,463,0.9978448275862069
 Sacramento St.,16,459,1.0
 North Dakota,155,452,0.9977924944812362
 Cornell,172,452,1.0
 South Dakota,233,450,1.0
 Yale,43,449,0.9977777777777778
-SIU Edwardsville,2565,448,1.0
-New Orleans,2443,444,1.0
+SIU Edwardsville,2565,449,1.0
+New Orleans,2443,445,1.0
 Princeton,163,440,1.0
 Penn,219,434,1.0
 Brown,225,431,1.0
@@ -347,7 +347,7 @@ Nebraska Omaha,2437,397,1.0
 Northern Kentucky,94,381,1.0
 Grand Canyon,2253,374,1.0
 UMass Lowell,2349,350,1.0
-Abilene Christian,2000,344,1.0
+Abilene Christian,2000,345,1.0
 Incarnate Word,2916,332,1.0
 Savannah St.,2542,315,1.0
 Cal Baptist,2856,224,1.0
@@ -364,7 +364,7 @@ Lindenwood,2815,124,1.0
 Southern Indiana,88,119,1.0
 Stonehill,284,112,1.0
 Centenary,2113,111,0.9652173913043478
-Le Moyne,2330,91,1.0
+Le Moyne,2330,92,1.0
 Winston Salem St.,2736,69,1.0
 Mercyhurst,2385,65,1.0
 West Georgia,2698,62,1.0
@@ -418,29 +418,29 @@ Huston-Tillotson,2281,15,1.0
 Trinity Christian,2652,15,0.9375
 Central Pennsylvania College,3164,15,1.0
 Southern Wesleyan,2576,15,1.0
+CarolinaU,108942,15,1.0
 William Carey,2730,15,1.0
-Oakwood,3083,14,1.0
 Southwestern Christ.,3238,14,1.0
-Lincoln (CA),124946,14,1.0
+West Florida,2697,14,1.0
 Reinhardt,2890,14,1.0
 Siena Heights,2562,14,1.0
 McMurry,241,14,1.0
-Northwest Indian,3218,14,1.0
 St. Mary's MD,117,14,1.0
-CarolinaU,108942,14,1.0
-Mars Hill,2369,13,1.0
+Oakwood,3083,14,1.0
+Lincoln (CA),124946,14,1.0
+Northwest Indian,3218,14,1.0
 Pfeiffer,2945,13,1.0
 Erskine,2215,13,1.0
 N.C. Wesleyan,286,13,1.0
 Schreiner,2544,13,1.0
 North Greenville,2822,13,1.0
-Tennessee Wesleyan,2632,13,1.0
+Mars Hill,2369,13,1.0
 Benedictine Mesa,110031,13,0.9285714285714286
 Loyola LA,100,13,1.0
 Eureka,101,13,1.0
-La Sierra,3167,13,1.0
-West Florida,2697,13,1.0
+Tennessee Wesleyan,2632,13,1.0
 Northwest (WA),2465,13,1.0
+La Sierra,3167,13,1.0
 Arkansas Baptist,2027,13,1.0
 La Verne,2318,12,1.0
 Hardin-Simmons,2810,12,1.0
@@ -520,18 +520,20 @@ Trinity (TX),386,8,1.0
 Michigan-Dearborn,2391,8,1.0
 Willamette,2930,8,1.0
 Franciscan,111170,8,1.0
+Middle Ga. St.,109014,8,1.0
+Misericordia,111902,8,1.0
 Wilberforce,2726,8,1.0
-Fisher,524,8,1.0
+Lancaster Bible,123306,8,1.0
 Notre Dame (MD),128342,8,1.0
+Cleary,128438,8,1.0
 New College (FL),128550,8,1.0
 Cal Lutheran,2094,8,1.0
 MUW,126826,8,1.0
-Middle Ga. St.,109014,8,1.0
-Lancaster Bible,123306,8,1.0
+Fisher,524,8,1.0
 UNT Dallas,126794,8,1.0
 Ave Maria,3178,8,1.0
 George Fox,415,8,1.0
-Misericordia,111902,8,1.0
+Rhodes,2519,8,1.0
 Mayville St.,561,8,1.0
 St. Mary-Woods,126824,8,1.0
 Mount Olive,2418,8,1.0
@@ -546,19 +548,19 @@ Menlo,2381,8,1.0
 Tougaloo,2650,8,0.8888888888888888
 Holy Names,2868,8,1.0
 Kean,2871,8,1.0
-Rhodes,2519,8,1.0
+Walla Walla,3152,8,1.0
 Occidental,2475,8,1.0
 Medgar Evers,2380,8,1.0
 Pacific Union,594,8,1.0
-Walla Walla,3152,8,1.0
-Oglethorpe,2476,8,1.0
 Voorhees,2679,8,1.0
+Oglethorpe,2476,8,1.0
 Eastern New Mexico,2201,8,1.0
+Westminster (PA),2849,7,1.0
+Dallas,2163,7,1.0
+VTSU-Johnson,126751,7,1.0
 Miami Hamilton,124809,7,1.0
-LSU-Alexandria,108817,7,1.0
 Shenandoah,2828,7,1.0
-Haskell,535,7,1.0
-Morehouse,60,7,1.0
+Anderson SC,380,7,1.0
 Coker,229,7,1.0
 Valley Forge,110414,7,1.0
 Ottawa (AZ),111254,7,1.0
@@ -566,16 +568,16 @@ Lyon,2358,7,1.0
 Quincy,2825,7,1.0
 SUNY Maritime,2951,7,1.0
 Gwynedd Mercy,461,7,1.0
-Asbury,2036,7,1.0
-Tiffin,2838,7,1.0
-Dallas,2163,7,1.0
-Cleary,128438,7,1.0
-Hawaii Hilo,2267,7,1.0
-Point Park,214,7,1.0
-San Francisco St.,22,7,1.0
 Concord,2148,7,1.0
-Westminster (PA),2849,7,1.0
-VTSU-Johnson,126751,7,1.0
+Haskell,535,7,1.0
+LSU-Alexandria,108817,7,1.0
+Asbury,2036,7,1.0
+Hawaii Hilo,2267,7,1.0
+San Francisco St.,22,7,1.0
+Point Park,214,7,1.0
+Tiffin,2838,7,1.0
+Morehouse,60,7,1.0
+UMass Boston,2660,7,1.0
 Gallaudet,417,7,1.0
 Cairn,3216,7,1.0
 Fla. Memorial,2227,7,1.0
@@ -592,18 +594,18 @@ Georgian Court,111179,7,1.0
 Harris-Stowe,534,7,1.0
 Morris,571,7,1.0
 Bethany (WV),2062,7,1.0
-Anderson SC,380,7,1.0
+Virginia-Wise,2842,7,1.0
 St. Mary's (TX),2610,7,1.0
 Peru St.,596,7,1.0
 Penn St.-Wilkes Barre,111942,7,1.0
-Virginia-Wise,2842,7,1.0
-Culver Stockton,510,7,1.0
 Limestone,2336,7,1.0
-McKendree,2816,7,1.0
+Culver Stockton,510,7,1.0
 St. Edwards,244,7,1.0
-UMass Boston,2660,7,1.0
+McKendree,2816,7,1.0
 Merchant Marine,2383,7,1.0
 Mid-Amer. Christian,3126,7,1.0
+Pacific Lutheran,2486,6,1.0
+Texas-Tyler,3086,6,1.0
 Florida College,3244,6,1.0
 St. Xavier,2615,6,1.0
 Wis.-Stout,2744,6,1.0
@@ -615,50 +617,50 @@ Justice U.,130183,6,1.0
 Mount St. Joseph,2419,6,1.0
 Hannibal-La Grange,533,6,1.0
 Thomas (ME),2645,6,1.0
-Pacific Lutheran,2486,6,1.0
+Saint Elizabeth,66786,6,1.0
 CMSV,329,6,1.0
-Carlow,123313,6,1.0
-Randall,3090,6,1.0
-MIT,109,6,1.0
 Vanguard,2585,6,1.0
+Randall,3090,6,1.0
 Coe College,2141,6,1.0
+MIT,109,6,1.0
+Carlow,123313,6,1.0
 Sul Ross St.,2834,6,1.0
 Transylvania,2975,6,1.0
 Westmont,2716,6,1.0
 Doane,2178,6,1.0
 Lees-McRae,2327,6,1.0
-Fort Valley State,2232,6,1.0
+Rivier,111913,6,1.0
 Penn State York,112706,6,1.0
 Trinity (FL),3155,6,0.75
 Warner Pacific,2952,6,1.0
-Texas-Tyler,3086,6,1.0
+Fort Valley State,2232,6,1.0
 Newberry,2444,6,1.0
-Saint Elizabeth,66786,6,1.0
+St. Joseph's LI,3196,6,1.0
 Portland Bible,3217,6,1.0
 St. Thomas Houston,3170,6,0.75
-St. Joseph's LI,3196,6,1.0
 Mercy,2384,6,1.0
+North Park,75,6,1.0
 Mitchell,108838,6,1.0
 Harding,2264,6,1.0
-North Park,75,6,1.0
-Rivier,111913,6,1.0
-Calvary,111176,5,1.0
+Mo. Baptist,2880,5,1.0
+Curry,40,5,1.0
 Mississippi Col.,2401,5,1.0
 Lincoln (MO),2876,5,1.0
-Montana Western,2701,5,1.0
-Curry,40,5,1.0
+Calvary,111176,5,1.0
+Lincoln PA,2339,5,1.0
 Linfield,203,5,1.0
+Lynchburg,2355,5,1.0
 Western Oregon,2848,5,1.0
 SUNY Canton,111947,5,1.0
 Elmira,347,5,1.0
 Stanton,128501,5,1.0
-Fort Lauderdale,123362,5,1.0
 William Woods,2931,5,1.0
+Fort Lauderdale,123362,5,1.0
 Penn St.-Schuylkill,128344,5,1.0
 Heidelberg,191,5,1.0
-Tennessee Southern,2370,5,1.0
 UHSP,112686,5,1.0
-Lincoln PA,2339,5,1.0
+Tennessee Southern,2370,5,1.0
+Montana Western,2701,5,1.0
 Bluefield Univ.,495,5,1.0
 West Va. Tech,2706,5,1.0
 Emory & Henry,2213,5,1.0
@@ -666,17 +668,17 @@ Va. Wesleyan,2672,5,1.0
 Belhaven,2056,5,1.0
 Regis CO,2518,5,1.0
 Southwestern Texas,2588,5,1.0
-Lynchburg,2355,5,1.0
 Johnson (TN),3239,5,1.0
-N.M. Highlands,2424,5,1.0
 Miles,2396,5,1.0
-CCNY,170,5,1.0
-Keystone,108860,5,1.0
-Embry-Riddle (AZ),111226,5,1.0
+N.M. Highlands,2424,5,1.0
 Ohio Christian,3121,5,1.0
 North Georgia,2455,5,0.8333333333333334
-Franklin,2233,5,1.0
+Keystone,108860,5,1.0
+CCNY,170,5,1.0
+Embry-Riddle (AZ),111226,5,1.0
+Mansfield,2365,5,1.0
 Chestnut Hill,469,5,1.0
+Franklin,2233,5,1.0
 York (NE),109998,5,1.0
 Texas Wesleyan,2642,5,1.0
 Concordia (MI),2985,5,1.0
@@ -750,7 +752,6 @@ LeMoyne-Owen,2917,4,1.0
 Life (GA),124721,4,1.0
 Fredonia,2902,4,1.0
 Alaska-Anchorage,1,4,1.0
-Mansfield,2365,4,1.0
 Rocky Mountain,2826,4,1.0
 Fontbonne,459,4,1.0
 Vassar,185,4,1.0
@@ -770,7 +771,6 @@ VTSU Lyndon,551,4,1.0
 Yellowstone Chris.,123391,4,1.0
 Dickinson St.,316,4,1.0
 College of Idaho,3159,4,1.0
-Mo. Baptist,2880,4,1.0
 Chapman,411,4,1.0
 Anderson (IN),2023,4,1.0
 SUNY Delhi,126848,4,1.0
